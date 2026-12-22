@@ -96,14 +96,6 @@ export const translations = {
             "Maintenance and technical support for computers and devices, operational and administrative management of activities, creation and management of the association's website, and organization of the 31st \"Città di Poggiomarino\" National Poetry Award.",
         },
         {
-          role: "Gym Coach / Personal Trainer",
-          other: true,
-          org: "Evolve ASD",
-          period: "Sep 2022 - Jul 2024",
-          description:
-            "Postural exercise instructor. Created personalized training programs, supervised and assisted members on the gym floor, led postural exercise sessions and coordinated staff operations.",
-        },
-        {
           role: "Computer Science Degree",
           education: true,
           org: "University of Salerno (UNISA) - Fisciano (SA)",
@@ -269,14 +261,6 @@ export const translations = {
           period: "Set 2021 - Lug 2022",
           description:
             "Manutenzione e supporto tecnico di computer e dispositivi, gestione operativa e amministrativa delle attività, creazione e gestione del sito web dell'associazione e organizzazione del 31º Premio Nazionale di Poesia \"Città di Poggiomarino\".",
-        },
-        {
-          role: "Coach di sala / Personal Trainer",
-          other: true,
-          org: "Evolve ASD",
-          period: "Set 2022 - Lug 2024",
-          description:
-            "Istruttore di ginnastica posturale. Creazione di programmi di allenamento personalizzati, supervisione e assistenza in sala, conduzione di attività di ginnastica posturale e coordinamento operativo del personale.",
         },
         {
           role: "Laurea in Informatica",
