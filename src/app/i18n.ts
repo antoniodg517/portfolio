@@ -83,17 +83,25 @@ export const translations = {
         },
         {
           role: "Web Developer",
-          org: "Il Meridiano Sport - Poggiomarino (NA)",
+          org: "Kore Studio, Dime Sport, Il Meridiano Sport - Poggiomarino (NA)",
           period: "Nov 2025 - Jan 2026",
           description:
-            "Designed and developed ilmeridianosport.it, managed the platform structure and content, optimized the user experience and page organization, and provided technical support and maintenance.",
+            "Designed and developed korestudioadv.it, dimesport.it and ilmeridianosport.it: managed structure and content, optimized the user experience and page organization, and provided technical support and maintenance.",
         },
         {
-          role: "IT Support",
+          role: "IT Support / General Operations",
           org: "Pro Loco Poggiomarino - Poggiomarino (NA)",
           period: "Sep 2021 - Jul 2022",
           description:
-            "Handled maintenance and technical support for computers and IT devices, supported operational and administrative activities, helped organize the 31st National Poetry Award, and managed the association website.",
+            "Maintenance and technical support for computers and devices, operational and administrative management of activities, creation and management of the association's website, and organization of the 31st \"Città di Poggiomarino\" National Poetry Award.",
+        },
+        {
+          role: "Gym Coach / Personal Trainer",
+          other: true,
+          org: "Evolve ASD",
+          period: "Sep 2022 - Jul 2024",
+          description:
+            "Postural exercise instructor. Created personalized training programs, supervised and assisted members on the gym floor, led postural exercise sessions and coordinated staff operations.",
         },
         {
           role: "Computer Science Degree",
@@ -250,17 +258,25 @@ export const translations = {
         },
         {
           role: "Web Developer",
-          org: "Il Meridiano Sport - Poggiomarino (NA)",
+          org: "Kore Studio, Dime Sport, Il Meridiano Sport - Poggiomarino (NA)",
           period: "Nov 2025 - Gen 2026",
           description:
-            "Progettazione e sviluppo del sito ilmeridianosport.it, gestione della struttura e dei contenuti della piattaforma, ottimizzazione dell'esperienza utente e dell'organizzazione delle pagine, supporto tecnico e manutenzione.",
+            "Progettazione e sviluppo dei siti korestudioadv.it, dimesport.it e ilmeridianosport.it: gestione della struttura e dei contenuti, ottimizzazione dell'esperienza utente e dell'organizzazione delle pagine, supporto tecnico e manutenzione.",
         },
         {
-          role: "Supporto IT",
+          role: "Supporto IT / Factotum aziendale",
           org: "Pro Loco Poggiomarino - Poggiomarino (NA)",
           period: "Set 2021 - Lug 2022",
           description:
-            "Manutenzione e supporto tecnico di computer e dispositivi informatici, supporto alle attività operative e amministrative, organizzazione del 31º Premio Nazionale di Poesia e gestione del sito web dell'associazione.",
+            "Manutenzione e supporto tecnico di computer e dispositivi, gestione operativa e amministrativa delle attività, creazione e gestione del sito web dell'associazione e organizzazione del 31º Premio Nazionale di Poesia \"Città di Poggiomarino\".",
+        },
+        {
+          role: "Coach di sala / Personal Trainer",
+          other: true,
+          org: "Evolve ASD",
+          period: "Set 2022 - Lug 2024",
+          description:
+            "Istruttore di ginnastica posturale. Creazione di programmi di allenamento personalizzati, supervisione e assistenza in sala, conduzione di attività di ginnastica posturale e coordinamento operativo del personale.",
         },
         {
           role: "Laurea in Informatica",

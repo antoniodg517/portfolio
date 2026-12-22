@@ -6,7 +6,8 @@ import { reveal } from "./reveal";
 export function Experience({ lang }: { lang: Lang }) {
   const t = translations[lang].experience;
   const groups = [
-    { label: lang === "it" ? "Lavoro" : "Work", items: t.items.filter((item) => !("education" in item)) },
+    { label: lang === "it" ? "Lavoro" : "Work", items: t.items.filter((item) => !("education" in item) && !("other" in item)) },
+    { label: lang === "it" ? "Altra esperienza" : "Other experience", items: t.items.filter((item) => "other" in item) },
     { label: lang === "it" ? "Formazione" : "Education", items: t.items.filter((item) => "education" in item) },
   ];
   return (
