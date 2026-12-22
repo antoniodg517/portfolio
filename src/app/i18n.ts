@@ -31,7 +31,7 @@ export const translations = {
       stats: [
         { value: "2026", label: "Computer Science degree" },
         { value: "B2", label: "English level" },
-        { value: "20", label: "Digital skills in CV" },
+        { value: "35", label: "Verified certifications" },
         { value: "HRI", label: "AI thesis project" },
       ],
     },
@@ -71,14 +71,15 @@ export const translations = {
     },
     experience: {
       label: "Timeline",
-      headline: "Experience & Education.",
+      headline: "Experience and education.",
       items: [
         {
           role: "Full Stack Developer",
           org: "Wonderlab srl - Salerno (SA)",
           period: "Jul 2026 - Present",
           description:
-            "Design and development of REST/JSON APIs for iOS/Android mobile apps, development and maintenance of a CMS for content management, integration of external video streaming services, database query optimization, application security and personal data protection (GDPR), definition of API contracts with the mobile developer and the client, and version control with Git/GitLab. Technologies: Ruby on Rails, MySQL, REST API, Git/GitLab.",
+            "Design and development of REST/JSON APIs for iOS/Android mobile apps, development and maintenance of a CMS for content management, integration of external video streaming services, database query optimization, application security and personal data protection (GDPR), definition of API contracts with the mobile developer and the client, and version control with Git/GitLab.",
+          tech: ["Ruby on Rails", "MySQL", "REST API", "Git/GitLab"],
         },
         {
           role: "Web Developer",
@@ -96,6 +97,7 @@ export const translations = {
         },
         {
           role: "Computer Science Degree",
+          education: true,
           org: "University of Salerno (UNISA) - Fisciano (SA)",
           period: "Sep 2017 - Mar 2026",
           description:
@@ -103,6 +105,7 @@ export const translations = {
         },
         {
           role: "IT Diploma",
+          education: true,
           org: "I.I.S. Enrico Fermi - Sarno (SA)",
           period: "Sep 2012 - Jul 2017",
           description:
@@ -112,7 +115,7 @@ export const translations = {
     },
     skills: {
       label: "Technical Stack",
-      headline: "Skills from my CV.",
+      headline: "The tools I work with.",
     },
     contact: {
       label: "Contact",
@@ -128,13 +131,13 @@ export const translations = {
     hobby: {
       label: "Hobby",
       headline: "Passions beyond code.",
-      intro: "Four interests that shape how I train, observe, collect and explore.",
+      intro: "The interests that shape how I train, observe, collect and explore.",
       items: [
         {
-          title: "Bodybuilding",
+          title: "Bodybuilding and running",
           kicker: "Training & discipline",
           description:
-            "I train with weights and follow bodybuilding with dedication and consistency. A passion that has developed my discipline, attention to detail and a mindset focused on continuous improvement.",
+            "I train with weights and I run, with dedication and consistency. Two passions that have developed my discipline, attention to detail and a mindset focused on continuous improvement.",
         },
         {
           title: "Trading Cards",
@@ -195,7 +198,7 @@ export const translations = {
       stats: [
         { value: "2026", label: "Laurea in Informatica" },
         { value: "B2", label: "Livello inglese" },
-        { value: "20", label: "Skill digitali nel CV" },
+        { value: "35", label: "Certificazioni verificate" },
         { value: "HRI", label: "Progetto AI di tesi" },
       ],
     },
@@ -235,14 +238,15 @@ export const translations = {
     },
     experience: {
       label: "Timeline",
-      headline: "Esperienza & Formazione.",
+      headline: "Esperienza e formazione.",
       items: [
         {
           role: "Full Stack Developer",
           org: "Wonderlab srl - Salerno (SA)",
           period: "Lug 2026 - Presente",
           description:
-            "Progettazione e sviluppo di API REST/JSON per app mobile iOS/Android, sviluppo e manutenzione di un CMS per la gestione dei contenuti, integrazione di servizi esterni di streaming video, ottimizzazione delle query sul database, sicurezza applicativa e protezione dei dati personali (GDPR), definizione dei contratti delle API con lo sviluppatore mobile e con il cliente, versionamento con Git/GitLab. Tecnologie: Ruby on Rails, MySQL, REST API, Git/GitLab.",
+            "Progettazione e sviluppo di API REST/JSON per app mobile iOS/Android, sviluppo e manutenzione di un CMS per la gestione dei contenuti, integrazione di servizi esterni di streaming video, ottimizzazione delle query sul database, sicurezza applicativa e protezione dei dati personali (GDPR), definizione dei contratti delle API con lo sviluppatore mobile e con il cliente, versionamento con Git/GitLab.",
+          tech: ["Ruby on Rails", "MySQL", "REST API", "Git/GitLab"],
         },
         {
           role: "Web Developer",
@@ -260,6 +264,7 @@ export const translations = {
         },
         {
           role: "Laurea in Informatica",
+          education: true,
           org: "Università degli Studi di Salerno (UNISA) - Fisciano (SA)",
           period: "Set 2017 - Mar 2026",
           description:
@@ -267,6 +272,7 @@ export const translations = {
         },
         {
           role: "Diploma di Perito Informatico",
+          education: true,
           org: "I.I.S. Enrico Fermi - Sarno (SA)",
           period: "Set 2012 - Lug 2017",
           description:
@@ -276,7 +282,7 @@ export const translations = {
     },
     skills: {
       label: "Stack Tecnico",
-      headline: "Competenze dal mio CV.",
+      headline: "Gli strumenti che uso.",
     },
     contact: {
       label: "Contatti",
@@ -292,13 +298,13 @@ export const translations = {
     hobby: {
       label: "Hobby",
       headline: "Passioni oltre il codice.",
-      intro: "Quattro interessi che raccontano come mi alleno, osservo, colleziono ed esploro.",
+      intro: "Gli interessi che raccontano come mi alleno, osservo, colleziono ed esploro.",
       items: [
         {
-          title: "Bodybuilding",
+          title: "Bodybuilding e corsa",
           kicker: "Allenamento & disciplina",
           description:
-            "Mi alleno con i pesi e seguo il bodybuilding con dedizione e costanza. Una passione che ha sviluppato la mia disciplina, attenzione ai dettagli e una mentalità orientata al miglioramento continuo.",
+            "Mi alleno con i pesi e corro, con dedizione e costanza. Due passioni che hanno sviluppato la mia disciplina, attenzione ai dettagli e una mentalità orientata al miglioramento continuo.",
         },
         {
           title: "Trading Card",
